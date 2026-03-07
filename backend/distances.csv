@@ -1,0 +1,883 @@
+city,origin,origin_act,destination,destination_act,distance
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Aqua SIX Plongée,scuba diving,27301
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Aquabobble.com,scuba diving,29705
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,29830
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Plongequilibre Magasin SARL,scuba diving,28141
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Paris diving plongee parisienne,scuba diving,38835
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Ap Plongée,scuba diving,29705
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,isanthea,scuba diving,33445
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Pretaplonger Paris,scuba diving,35357
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Training Center Diving,scuba diving,28148
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Au Vieux Campeur,scuba diving,33273
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,4000 METRES,scuba diving,27733
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Bleu Passion,scuba diving,26466
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Au Vieux Campeur,scuba diving,33456
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Paris Plongée,scuba diving,29726
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Subaqua Club de Paris,scuba diving,26418
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Aquarev,scuba diving,34436
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Boulogne Plongée,scuba diving,35014
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Isanthea.com école de plongée,scuba diving,26516
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Club de Plongée du 5ème arrondissement,scuba diving,33370
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,Fadis Diving,scuba diving,37298
+"(48.8575475, 2.3513765)",BattleKart Paris Nord Villepinte,karting,origin,origin,34066
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Aqua SIX Plongée,scuba diving,34140
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Aquabobble.com,scuba diving,34427
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,34552
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Plongequilibre Magasin SARL,scuba diving,16204
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Paris diving plongee parisienne,scuba diving,16779
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Ap Plongée,scuba diving,34427
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,isanthea,scuba diving,18524
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Pretaplonger Paris,scuba diving,15453
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Training Center Diving,scuba diving,17630
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Au Vieux Campeur,scuba diving,18546
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,4000 METRES,scuba diving,27642
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Bleu Passion,scuba diving,31188
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Au Vieux Campeur,scuba diving,18535
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Paris Plongée,scuba diving,34448
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Subaqua Club de Paris,scuba diving,25935
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Aquarev,scuba diving,18210
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Boulogne Plongée,scuba diving,17370
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Isanthea.com école de plongée,scuba diving,18209
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Club de Plongée du 5ème arrondissement,scuba diving,19245
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,Fadis Diving,scuba diving,8696
+"(48.8575475, 2.3513765)","AEROKART - Karting, Chute Libre Indoor, Escape Game. Particuliers - Entreprises - Evènements",karting,origin,origin,17841
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Aqua SIX Plongée,scuba diving,23144
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Aquabobble.com,scuba diving,19597
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,19722
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Plongequilibre Magasin SARL,scuba diving,30232
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Paris diving plongee parisienne,scuba diving,20105
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Ap Plongée,scuba diving,19597
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,isanthea,scuba diving,18953
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Pretaplonger Paris,scuba diving,23497
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Training Center Diving,scuba diving,24455
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Au Vieux Campeur,scuba diving,19074
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,4000 METRES,scuba diving,22063
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Bleu Passion,scuba diving,20034
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Au Vieux Campeur,scuba diving,18964
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Paris Plongée,scuba diving,19618
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Subaqua Club de Paris,scuba diving,23804
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Aquarev,scuba diving,23430
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Boulogne Plongée,scuba diving,21333
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Isanthea.com école de plongée,scuba diving,30416
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Club de Plongée du 5ème arrondissement,scuba diving,18397
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,Fadis Diving,scuba diving,37735
+"(48.8575475, 2.3513765)",BattleKart Paris Sud Massy,karting,origin,origin,23060
+"(48.8575475, 2.3513765)",KARTING 93,karting,Aqua SIX Plongée,scuba diving,19451
+"(48.8575475, 2.3513765)",KARTING 93,karting,Aquabobble.com,scuba diving,21855
+"(48.8575475, 2.3513765)",KARTING 93,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,21980
+"(48.8575475, 2.3513765)",KARTING 93,karting,Plongequilibre Magasin SARL,scuba diving,22435
+"(48.8575475, 2.3513765)",KARTING 93,karting,Paris diving plongee parisienne,scuba diving,30985
+"(48.8575475, 2.3513765)",KARTING 93,karting,Ap Plongée,scuba diving,21855
+"(48.8575475, 2.3513765)",KARTING 93,karting,isanthea,scuba diving,25595
+"(48.8575475, 2.3513765)",KARTING 93,karting,Pretaplonger Paris,scuba diving,29651
+"(48.8575475, 2.3513765)",KARTING 93,karting,Training Center Diving,scuba diving,22442
+"(48.8575475, 2.3513765)",KARTING 93,karting,Au Vieux Campeur,scuba diving,25423
+"(48.8575475, 2.3513765)",KARTING 93,karting,4000 METRES,scuba diving,19883
+"(48.8575475, 2.3513765)",KARTING 93,karting,Bleu Passion,scuba diving,18616
+"(48.8575475, 2.3513765)",KARTING 93,karting,Au Vieux Campeur,scuba diving,25606
+"(48.8575475, 2.3513765)",KARTING 93,karting,Paris Plongée,scuba diving,21876
+"(48.8575475, 2.3513765)",KARTING 93,karting,Subaqua Club de Paris,scuba diving,19193
+"(48.8575475, 2.3513765)",KARTING 93,karting,Aquarev,scuba diving,26586
+"(48.8575475, 2.3513765)",KARTING 93,karting,Boulogne Plongée,scuba diving,32213
+"(48.8575475, 2.3513765)",KARTING 93,karting,Isanthea.com école de plongée,scuba diving,20809
+"(48.8575475, 2.3513765)",KARTING 93,karting,Club de Plongée du 5ème arrondissement,scuba diving,25520
+"(48.8575475, 2.3513765)",KARTING 93,karting,Fadis Diving,scuba diving,31592
+"(48.8575475, 2.3513765)",KARTING 93,karting,origin,origin,26216
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Aqua SIX Plongée,scuba diving,40055
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Aquabobble.com,scuba diving,42459
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,42584
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Plongequilibre Magasin SARL,scuba diving,40895
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Paris diving plongee parisienne,scuba diving,51589
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Ap Plongée,scuba diving,42459
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,isanthea,scuba diving,46199
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Pretaplonger Paris,scuba diving,48111
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Training Center Diving,scuba diving,40902
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Au Vieux Campeur,scuba diving,46027
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,4000 METRES,scuba diving,40487
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Bleu Passion,scuba diving,39220
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Au Vieux Campeur,scuba diving,46210
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Paris Plongée,scuba diving,42480
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Subaqua Club de Paris,scuba diving,39172
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Aquarev,scuba diving,47190
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Boulogne Plongée,scuba diving,47768
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Isanthea.com école de plongée,scuba diving,39270
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Club de Plongée du 5ème arrondissement,scuba diving,46124
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,Fadis Diving,scuba diving,50052
+"(48.8575475, 2.3513765)",BattleKart Paris-Dammartin,karting,origin,origin,46820
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Aqua SIX Plongée,scuba diving,42878
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Aquabobble.com,scuba diving,42359
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,42484
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Plongequilibre Magasin SARL,scuba diving,33975
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Paris diving plongee parisienne,scuba diving,29251
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Ap Plongée,scuba diving,42359
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,isanthea,scuba diving,38740
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Pretaplonger Paris,scuba diving,25334
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Training Center Diving,scuba diving,35625
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Au Vieux Campeur,scuba diving,38541
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,4000 METRES,scuba diving,41797
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Bleu Passion,scuba diving,39768
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Au Vieux Campeur,scuba diving,38751
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Paris Plongée,scuba diving,42380
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Subaqua Club de Paris,scuba diving,43538
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Aquarev,scuba diving,34600
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Boulogne Plongée,scuba diving,24745
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Isanthea.com école de plongée,scuba diving,35319
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Club de Plongée du 5ème arrondissement,scuba diving,38131
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,Fadis Diving,scuba diving,26410
+"(48.8575475, 2.3513765)",Speed Park St Quentin En Yvelines,karting,origin,origin,34231
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Aqua SIX Plongée,scuba diving,6048
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Aquabobble.com,scuba diving,3139
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,3264
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Plongequilibre Magasin SARL,scuba diving,19250
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Paris diving plongee parisienne,scuba diving,10823
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Ap Plongée,scuba diving,3139
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,isanthea,scuba diving,5343
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Pretaplonger Paris,scuba diving,14215
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Training Center Diving,scuba diving,7359
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Au Vieux Campeur,scuba diving,5171
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,4000 METRES,scuba diving,4967
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Bleu Passion,scuba diving,2938
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Au Vieux Campeur,scuba diving,5354
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Paris Plongée,scuba diving,3160
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Subaqua Club de Paris,scuba diving,6708
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Aquarev,scuba diving,6334
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Boulogne Plongée,scuba diving,12051
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Isanthea.com école de plongée,scuba diving,19356
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Club de Plongée du 5ème arrondissement,scuba diving,5268
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,Fadis Diving,scuba diving,25758
+"(48.8575475, 2.3513765)",Smile World - Bercy 2,karting,origin,origin,5964
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Aqua SIX Plongée,scuba diving,43731
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Aquabobble.com,scuba diving,44018
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,44143
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Plongequilibre Magasin SARL,scuba diving,30413
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Paris diving plongee parisienne,scuba diving,38968
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Ap Plongée,scuba diving,44018
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,isanthea,scuba diving,40713
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Pretaplonger Paris,scuba diving,37642
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Training Center Diving,scuba diving,37256
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Au Vieux Campeur,scuba diving,47586
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,4000 METRES,scuba diving,37233
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Bleu Passion,scuba diving,40779
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Au Vieux Campeur,scuba diving,40724
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Paris Plongée,scuba diving,44039
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Subaqua Club de Paris,scuba diving,35526
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Aquarev,scuba diving,40399
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Boulogne Plongée,scuba diving,39559
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Isanthea.com école de plongée,scuba diving,27800
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Club de Plongée du 5ème arrondissement,scuba diving,47683
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,Fadis Diving,scuba diving,28746
+"(48.8575475, 2.3513765)",SpeedPark Conflans,karting,origin,origin,40030
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Aqua SIX Plongée,scuba diving,49940
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Aquabobble.com,scuba diving,50227
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,50352
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Plongequilibre Magasin SARL,scuba diving,36622
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Paris diving plongee parisienne,scuba diving,45248
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Ap Plongée,scuba diving,50227
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,isanthea,scuba diving,53967
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Pretaplonger Paris,scuba diving,43203
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Training Center Diving,scuba diving,43465
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Au Vieux Campeur,scuba diving,53795
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,4000 METRES,scuba diving,43442
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Bleu Passion,scuba diving,46988
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Au Vieux Campeur,scuba diving,53978
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Paris Plongée,scuba diving,50248
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Subaqua Club de Paris,scuba diving,41735
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Aquarev,scuba diving,41583
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Boulogne Plongée,scuba diving,45120
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Isanthea.com école de plongée,scuba diving,34009
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Club de Plongée du 5ème arrondissement,scuba diving,53892
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,Fadis Diving,scuba diving,36936
+"(48.8575475, 2.3513765)",RKC Karting | Paris,karting,origin,origin,41214
+"(48.8575475, 2.3513765)",Kartland,karting,Aqua SIX Plongée,scuba diving,53703
+"(48.8575475, 2.3513765)",Kartland,karting,Aquabobble.com,scuba diving,36782
+"(48.8575475, 2.3513765)",Kartland,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,36907
+"(48.8575475, 2.3513765)",Kartland,karting,Plongequilibre Magasin SARL,scuba diving,60816
+"(48.8575475, 2.3513765)",Kartland,karting,Paris diving plongee parisienne,scuba diving,50689
+"(48.8575475, 2.3513765)",Kartland,karting,Ap Plongée,scuba diving,36782
+"(48.8575475, 2.3513765)",Kartland,karting,isanthea,scuba diving,49537
+"(48.8575475, 2.3513765)",Kartland,karting,Pretaplonger Paris,scuba diving,54081
+"(48.8575475, 2.3513765)",Kartland,karting,Training Center Diving,scuba diving,55014
+"(48.8575475, 2.3513765)",Kartland,karting,Au Vieux Campeur,scuba diving,49658
+"(48.8575475, 2.3513765)",Kartland,karting,4000 METRES,scuba diving,52622
+"(48.8575475, 2.3513765)",Kartland,karting,Bleu Passion,scuba diving,50593
+"(48.8575475, 2.3513765)",Kartland,karting,Au Vieux Campeur,scuba diving,49548
+"(48.8575475, 2.3513765)",Kartland,karting,Paris Plongée,scuba diving,36803
+"(48.8575475, 2.3513765)",Kartland,karting,Subaqua Club de Paris,scuba diving,54363
+"(48.8575475, 2.3513765)",Kartland,karting,Aquarev,scuba diving,53989
+"(48.8575475, 2.3513765)",Kartland,karting,Boulogne Plongée,scuba diving,51917
+"(48.8575475, 2.3513765)",Kartland,karting,Isanthea.com école de plongée,scuba diving,61000
+"(48.8575475, 2.3513765)",Kartland,karting,Club de Plongée du 5ème arrondissement,scuba diving,48956
+"(48.8575475, 2.3513765)",Kartland,karting,Fadis Diving,scuba diving,68307
+"(48.8575475, 2.3513765)",Kartland,karting,origin,origin,53619
+"(48.8575475, 2.3513765)",KYTO KART,karting,Aqua SIX Plongée,scuba diving,25109
+"(48.8575475, 2.3513765)",KYTO KART,karting,Aquabobble.com,scuba diving,25396
+"(48.8575475, 2.3513765)",KYTO KART,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,25521
+"(48.8575475, 2.3513765)",KYTO KART,karting,Plongequilibre Magasin SARL,scuba diving,9722
+"(48.8575475, 2.3513765)",KYTO KART,karting,Paris diving plongee parisienne,scuba diving,10297
+"(48.8575475, 2.3513765)",KYTO KART,karting,Ap Plongée,scuba diving,25396
+"(48.8575475, 2.3513765)",KYTO KART,karting,isanthea,scuba diving,12042
+"(48.8575475, 2.3513765)",KYTO KART,karting,Pretaplonger Paris,scuba diving,8495
+"(48.8575475, 2.3513765)",KYTO KART,karting,Training Center Diving,scuba diving,11148
+"(48.8575475, 2.3513765)",KYTO KART,karting,Au Vieux Campeur,scuba diving,12064
+"(48.8575475, 2.3513765)",KYTO KART,karting,4000 METRES,scuba diving,16387
+"(48.8575475, 2.3513765)",KYTO KART,karting,Bleu Passion,scuba diving,22157
+"(48.8575475, 2.3513765)",KYTO KART,karting,Au Vieux Campeur,scuba diving,12053
+"(48.8575475, 2.3513765)",KYTO KART,karting,Paris Plongée,scuba diving,25417
+"(48.8575475, 2.3513765)",KYTO KART,karting,Subaqua Club de Paris,scuba diving,16904
+"(48.8575475, 2.3513765)",KYTO KART,karting,Aquarev,scuba diving,11728
+"(48.8575475, 2.3513765)",KYTO KART,karting,Boulogne Plongée,scuba diving,10412
+"(48.8575475, 2.3513765)",KYTO KART,karting,Isanthea.com école de plongée,scuba diving,6463
+"(48.8575475, 2.3513765)",KYTO KART,karting,Club de Plongée du 5ème arrondissement,scuba diving,12763
+"(48.8575475, 2.3513765)",KYTO KART,karting,Fadis Diving,scuba diving,4375
+"(48.8575475, 2.3513765)",KYTO KART,karting,origin,origin,11359
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Aqua SIX Plongée,scuba diving,10406
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Aquabobble.com,scuba diving,12810
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,12935
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Plongequilibre Magasin SARL,scuba diving,19398
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Paris diving plongee parisienne,scuba diving,21940
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Ap Plongée,scuba diving,12810
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,isanthea,scuba diving,16550
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Pretaplonger Paris,scuba diving,25332
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Training Center Diving,scuba diving,12081
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Au Vieux Campeur,scuba diving,16378
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,4000 METRES,scuba diving,10838
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Bleu Passion,scuba diving,9571
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Au Vieux Campeur,scuba diving,16561
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Paris Plongée,scuba diving,12831
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Subaqua Club de Paris,scuba diving,10148
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Aquarev,scuba diving,17541
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Boulogne Plongée,scuba diving,23168
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Isanthea.com école de plongée,scuba diving,19504
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Club de Plongée du 5ème arrondissement,scuba diving,16475
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,Fadis Diving,scuba diving,28555
+"(48.8575475, 2.3513765)",NIKITO Rosny,karting,origin,origin,17171
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Aqua SIX Plongée,scuba diving,30443
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Aquabobble.com,scuba diving,23612
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,23737
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Plongequilibre Magasin SARL,scuba diving,43192
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Paris diving plongee parisienne,scuba diving,35341
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Ap Plongée,scuba diving,23612
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,isanthea,scuba diving,29738
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Pretaplonger Paris,scuba diving,44852
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Training Center Diving,scuba diving,31754
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Au Vieux Campeur,scuba diving,29566
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,4000 METRES,scuba diving,29362
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Bleu Passion,scuba diving,27537
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Au Vieux Campeur,scuba diving,29749
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Paris Plongée,scuba diving,23633
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Subaqua Club de Paris,scuba diving,31103
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Aquarev,scuba diving,30729
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Boulogne Plongée,scuba diving,36569
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Isanthea.com école de plongée,scuba diving,43299
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Club de Plongée du 5ème arrondissement,scuba diving,29663
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,Fadis Diving,scuba diving,55534
+"(48.8575475, 2.3513765)",SpeedPark Servon,karting,origin,origin,30359
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Aqua SIX Plongée,scuba diving,46170
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Aquabobble.com,scuba diving,39339
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,39464
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Plongequilibre Magasin SARL,scuba diving,76107
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Paris diving plongee parisienne,scuba diving,65980
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Ap Plongée,scuba diving,39339
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,isanthea,scuba diving,45465
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Pretaplonger Paris,scuba diving,69372
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Training Center Diving,scuba diving,47481
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Au Vieux Campeur,scuba diving,45293
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,4000 METRES,scuba diving,45089
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Bleu Passion,scuba diving,43264
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Au Vieux Campeur,scuba diving,45476
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Paris Plongée,scuba diving,39360
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Subaqua Club de Paris,scuba diving,46830
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Aquarev,scuba diving,46456
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Boulogne Plongée,scuba diving,67208
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Isanthea.com école de plongée,scuba diving,76291
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Club de Plongée du 5ème arrondissement,scuba diving,45390
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,Fadis Diving,scuba diving,83598
+"(48.8575475, 2.3513765)",La Briqueterie Les Etards (Karting Buffo),karting,origin,origin,46086
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Aqua SIX Plongée,scuba diving,19451
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Aquabobble.com,scuba diving,21855
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,21980
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Plongequilibre Magasin SARL,scuba diving,22435
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Paris diving plongee parisienne,scuba diving,30985
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Ap Plongée,scuba diving,21855
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,isanthea,scuba diving,25595
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Pretaplonger Paris,scuba diving,29651
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Training Center Diving,scuba diving,22442
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Au Vieux Campeur,scuba diving,25423
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,4000 METRES,scuba diving,19883
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Bleu Passion,scuba diving,18616
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Au Vieux Campeur,scuba diving,25606
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Paris Plongée,scuba diving,21876
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Subaqua Club de Paris,scuba diving,19193
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Aquarev,scuba diving,26586
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Boulogne Plongée,scuba diving,32213
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Isanthea.com école de plongée,scuba diving,20809
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Club de Plongée du 5ème arrondissement,scuba diving,25520
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,Fadis Diving,scuba diving,31592
+"(48.8575475, 2.3513765)",Association Sportive Karting Rosny,karting,origin,origin,26216
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Aqua SIX Plongée,scuba diving,48539
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Aquabobble.com,scuba diving,31618
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,31743
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Plongequilibre Magasin SARL,scuba diving,55652
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Paris diving plongee parisienne,scuba diving,45525
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Ap Plongée,scuba diving,31618
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,isanthea,scuba diving,44373
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Pretaplonger Paris,scuba diving,48917
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Training Center Diving,scuba diving,49850
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Au Vieux Campeur,scuba diving,44494
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,4000 METRES,scuba diving,47458
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Bleu Passion,scuba diving,45429
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Au Vieux Campeur,scuba diving,44384
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Paris Plongée,scuba diving,31639
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Subaqua Club de Paris,scuba diving,49199
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Aquarev,scuba diving,48825
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Boulogne Plongée,scuba diving,46753
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Isanthea.com école de plongée,scuba diving,55836
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Club de Plongée du 5ème arrondissement,scuba diving,43792
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,Fadis Diving,scuba diving,63143
+"(48.8575475, 2.3513765)",Kart Pro Racing,karting,origin,origin,48455
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Aqua SIX Plongée,scuba diving,3730
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Aquabobble.com,scuba diving,9016
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,9141
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Plongequilibre Magasin SARL,scuba diving,2952
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Paris diving plongee parisienne,scuba diving,6718
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Ap Plongée,scuba diving,9016
+"(48.8575475, 2.3513765)",E-motion Paris,karting,isanthea,scuba diving,3347
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Pretaplonger Paris,scuba diving,12209
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Training Center Diving,scuba diving,962
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Au Vieux Campeur,scuba diving,3369
+"(48.8575475, 2.3513765)",E-motion Paris,karting,4000 METRES,scuba diving,2034
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Bleu Passion,scuba diving,7383
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Au Vieux Campeur,scuba diving,3358
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Paris Plongée,scuba diving,9037
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Subaqua Club de Paris,scuba diving,3467
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Aquarev,scuba diving,1888
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Boulogne Plongée,scuba diving,9856
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Isanthea.com école de plongée,scuba diving,6624
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Club de Plongée du 5ème arrondissement,scuba diving,4068
+"(48.8575475, 2.3513765)",E-motion Paris,karting,Fadis Diving,scuba diving,14244
+"(48.8575475, 2.3513765)",E-motion Paris,karting,origin,origin,2664
+"(48.8575475, 2.3513765)",BRK,karting,Aqua SIX Plongée,scuba diving,49094
+"(48.8575475, 2.3513765)",BRK,karting,Aquabobble.com,scuba diving,48575
+"(48.8575475, 2.3513765)",BRK,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,48700
+"(48.8575475, 2.3513765)",BRK,karting,Plongequilibre Magasin SARL,scuba diving,40191
+"(48.8575475, 2.3513765)",BRK,karting,Paris diving plongee parisienne,scuba diving,35467
+"(48.8575475, 2.3513765)",BRK,karting,Ap Plongée,scuba diving,48575
+"(48.8575475, 2.3513765)",BRK,karting,isanthea,scuba diving,44956
+"(48.8575475, 2.3513765)",BRK,karting,Pretaplonger Paris,scuba diving,31550
+"(48.8575475, 2.3513765)",BRK,karting,Training Center Diving,scuba diving,41841
+"(48.8575475, 2.3513765)",BRK,karting,Au Vieux Campeur,scuba diving,44757
+"(48.8575475, 2.3513765)",BRK,karting,4000 METRES,scuba diving,48013
+"(48.8575475, 2.3513765)",BRK,karting,Bleu Passion,scuba diving,45984
+"(48.8575475, 2.3513765)",BRK,karting,Au Vieux Campeur,scuba diving,44967
+"(48.8575475, 2.3513765)",BRK,karting,Paris Plongée,scuba diving,48596
+"(48.8575475, 2.3513765)",BRK,karting,Subaqua Club de Paris,scuba diving,49754
+"(48.8575475, 2.3513765)",BRK,karting,Aquarev,scuba diving,40816
+"(48.8575475, 2.3513765)",BRK,karting,Boulogne Plongée,scuba diving,30961
+"(48.8575475, 2.3513765)",BRK,karting,Isanthea.com école de plongée,scuba diving,41535
+"(48.8575475, 2.3513765)",BRK,karting,Club de Plongée du 5ème arrondissement,scuba diving,44347
+"(48.8575475, 2.3513765)",BRK,karting,Fadis Diving,scuba diving,32626
+"(48.8575475, 2.3513765)",BRK,karting,origin,origin,40447
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Aqua SIX Plongée,scuba diving,78346
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Aquabobble.com,scuba diving,80750
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,80875
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Plongequilibre Magasin SARL,scuba diving,79173
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Paris diving plongee parisienne,scuba diving,89880
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Ap Plongée,scuba diving,80750
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,isanthea,scuba diving,84490
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Pretaplonger Paris,scuba diving,86389
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Training Center Diving,scuba diving,79180
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Au Vieux Campeur,scuba diving,84318
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,4000 METRES,scuba diving,78778
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Bleu Passion,scuba diving,77511
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Au Vieux Campeur,scuba diving,84501
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Paris Plongée,scuba diving,80771
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Subaqua Club de Paris,scuba diving,77450
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Aquarev,scuba diving,85481
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Boulogne Plongée,scuba diving,86046
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Isanthea.com école de plongée,scuba diving,77547
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Club de Plongée du 5ème arrondissement,scuba diving,84415
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,Fadis Diving,scuba diving,88330
+"(48.8575475, 2.3513765)",Karting Entertainment Neuilly,karting,origin,origin,85111
+"(48.8575475, 2.3513765)",Accelerio,karting,Aqua SIX Plongée,scuba diving,19374
+"(48.8575475, 2.3513765)",Accelerio,karting,Aquabobble.com,scuba diving,19661
+"(48.8575475, 2.3513765)",Accelerio,karting,Plongévasion Paris Padi Cmas Ffessm,scuba diving,19786
+"(48.8575475, 2.3513765)",Accelerio,karting,Plongequilibre Magasin SARL,scuba diving,3996
+"(48.8575475, 2.3513765)",Accelerio,karting,Paris diving plongee parisienne,scuba diving,8243
+"(48.8575475, 2.3513765)",Accelerio,karting,Ap Plongée,scuba diving,19661
+"(48.8575475, 2.3513765)",Accelerio,karting,isanthea,scuba diving,8607
+"(48.8575475, 2.3513765)",Accelerio,karting,Pretaplonger Paris,scuba diving,9410
+"(48.8575475, 2.3513765)",Accelerio,karting,Training Center Diving,scuba diving,7600
+"(48.8575475, 2.3513765)",Accelerio,karting,Au Vieux Campeur,scuba diving,8629
+"(48.8575475, 2.3513765)",Accelerio,karting,4000 METRES,scuba diving,10652
+"(48.8575475, 2.3513765)",Accelerio,karting,Bleu Passion,scuba diving,16422
+"(48.8575475, 2.3513765)",Accelerio,karting,Au Vieux Campeur,scuba diving,8618
+"(48.8575475, 2.3513765)",Accelerio,karting,Paris Plongée,scuba diving,19682
+"(48.8575475, 2.3513765)",Accelerio,karting,Subaqua Club de Paris,scuba diving,11169
+"(48.8575475, 2.3513765)",Accelerio,karting,Aquarev,scuba diving,8457
+"(48.8575475, 2.3513765)",Accelerio,karting,Boulogne Plongée,scuba diving,11327
+"(48.8575475, 2.3513765)",Accelerio,karting,Isanthea.com école de plongée,scuba diving,1712
+"(48.8575475, 2.3513765)",Accelerio,karting,Club de Plongée du 5ème arrondissement,scuba diving,9334
+"(48.8575475, 2.3513765)",Accelerio,karting,Fadis Diving,scuba diving,11453
+"(48.8575475, 2.3513765)",Accelerio,karting,origin,origin,8088
+"(48.8575475, 2.3513765)",origin,origin,Aqua SIX Plongée,scuba diving,4280
+"(48.8575475, 2.3513765)",origin,origin,Aquabobble.com,scuba diving,7305
+"(48.8575475, 2.3513765)",origin,origin,Plongévasion Paris Padi Cmas Ffessm,scuba diving,7430
+"(48.8575475, 2.3513765)",origin,origin,Plongequilibre Magasin SARL,scuba diving,5032
+"(48.8575475, 2.3513765)",origin,origin,Paris diving plongee parisienne,scuba diving,5363
+"(48.8575475, 2.3513765)",origin,origin,Ap Plongée,scuba diving,7305
+"(48.8575475, 2.3513765)",origin,origin,isanthea,scuba diving,1146
+"(48.8575475, 2.3513765)",origin,origin,Pretaplonger Paris,scuba diving,18473
+"(48.8575475, 2.3513765)",origin,origin,Training Center Diving,scuba diving,1959
+"(48.8575475, 2.3513765)",origin,origin,Au Vieux Campeur,scuba diving,1168
+"(48.8575475, 2.3513765)",origin,origin,4000 METRES,scuba diving,2584
+"(48.8575475, 2.3513765)",origin,origin,Bleu Passion,scuba diving,7795
+"(48.8575475, 2.3513765)",origin,origin,Au Vieux Campeur,scuba diving,1157
+"(48.8575475, 2.3513765)",origin,origin,Paris Plongée,scuba diving,7326
+"(48.8575475, 2.3513765)",origin,origin,Subaqua Club de Paris,scuba diving,4017
+"(48.8575475, 2.3513765)",origin,origin,Aquarev,scuba diving,934
+"(48.8575475, 2.3513765)",origin,origin,Boulogne Plongée,scuba diving,9607
+"(48.8575475, 2.3513765)",origin,origin,Isanthea.com école de plongée,scuba diving,9353
+"(48.8575475, 2.3513765)",origin,origin,Club de Plongée du 5ème arrondissement,scuba diving,1867
+"(48.8575475, 2.3513765)",origin,origin,Fadis Diving,scuba diving,15826
+"(48.8575475, 2.3513765)",origin,origin,origin,origin,0
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,The Edinburgh Diving Centre,scuba diving,12844
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Deep Blue Scuba,scuba diving,13387
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Deep Sea World,scuba diving,16541
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Divebunker,scuba diving,30949
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Sandy Bell's,scuba diving,18067
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Scuba Diving Scotland,scuba diving,60000
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Edinburgh Divers BSAC21,scuba diving,18153
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Edinburgh Diving Club,scuba diving,25605
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Aquatron Dive Centre,scuba diving,63051
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Calm + Chaos,scuba diving,16376
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Blue Hippo Diving,scuba diving,48193
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Just Dive HQ,scuba diving,75794
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Dive St Abbs,scuba diving,93845
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Sports Direct,scuba diving,15656
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Capernwray Diving Centre,scuba diving,283332
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,West Coast Diving,scuba diving,109973
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,West Lothian Sub-Aqua Club,scuba diving,17224
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Freedom Diving,scuba diving,44500
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Puffin Dive Centre,scuba diving,186079
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,Port Edgar Chandlery,scuba diving,7552
+"(55.953252, -3.188267)",Xtreme Karting / Combat Edinburgh,karting,origin,origin,16854
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,The Edinburgh Diving Centre,scuba diving,47857
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Deep Blue Scuba,scuba diving,45701
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Deep Sea World,scuba diving,36525
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Divebunker,scuba diving,49215
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Sandy Bell's,scuba diving,50381
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Scuba Diving Scotland,scuba diving,34946
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Edinburgh Divers BSAC21,scuba diving,48386
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Edinburgh Diving Club,scuba diving,57919
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Aquatron Dive Centre,scuba diving,38851
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Calm + Chaos,scuba diving,46609
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Blue Hippo Diving,scuba diving,37302
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Just Dive HQ,scuba diving,50740
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Dive St Abbs,scuba diving,126159
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Sports Direct,scuba diving,45889
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Capernwray Diving Centre,scuba diving,269871
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,West Coast Diving,scuba diving,84919
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,West Lothian Sub-Aqua Club,scuba diving,20785
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Freedom Diving,scuba diving,15348
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Puffin Dive Centre,scuba diving,157386
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,Port Edgar Chandlery,scuba diving,32437
+"(55.953252, -3.188267)",Xtreme Karting Falkirk,karting,origin,origin,47087
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,The Edinburgh Diving Centre,scuba diving,42155
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Deep Blue Scuba,scuba diving,47816
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Deep Sea World,scuba diving,25181
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Divebunker,scuba diving,27786
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Sandy Bell's,scuba diving,42890
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Scuba Diving Scotland,scuba diving,67147
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Edinburgh Divers BSAC21,scuba diving,44499
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Edinburgh Diving Club,scuba diving,44592
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Aquatron Dive Centre,scuba diving,71052
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Calm + Chaos,scuba diving,42722
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Blue Hippo Diving,scuba diving,69503
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Just Dive HQ,scuba diving,82941
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Dive St Abbs,scuba diving,128274
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Sports Direct,scuba diving,42002
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Capernwray Diving Centre,scuba diving,302072
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,West Coast Diving,scuba diving,117120
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,West Lothian Sub-Aqua Club,scuba diving,55218
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Freedom Diving,scuba diving,32743
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Puffin Dive Centre,scuba diving,165695
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,Port Edgar Chandlery,scuba diving,28532
+"(55.953252, -3.188267)",Knockhill Racing Circuit Ltd,karting,origin,origin,43200
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,The Edinburgh Diving Centre,scuba diving,14959
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Deep Blue Scuba,scuba diving,15077
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Deep Sea World,scuba diving,12860
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Divebunker,scuba diving,27268
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Sandy Bell's,scuba diving,15694
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Scuba Diving Scotland,scuba diving,63288
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Edinburgh Divers BSAC21,scuba diving,17303
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Edinburgh Diving Club,scuba diving,17396
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Aquatron Dive Centre,scuba diving,66339
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Calm + Chaos,scuba diving,15526
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Blue Hippo Diving,scuba diving,51481
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Just Dive HQ,scuba diving,79082
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Dive St Abbs,scuba diving,95512
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Sports Direct,scuba diving,14806
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Capernwray Diving Centre,scuba diving,286620
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,West Coast Diving,scuba diving,113261
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,West Lothian Sub-Aqua Club,scuba diving,19518
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Freedom Diving,scuba diving,44184
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Puffin Dive Centre,scuba diving,185763
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,Port Edgar Chandlery,scuba diving,5562
+"(55.953252, -3.188267)",Conifox Adventure Park,karting,origin,origin,16004
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,The Edinburgh Diving Centre,scuba diving,1555
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Deep Blue Scuba,scuba diving,3461
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Deep Sea World,scuba diving,22829
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Divebunker,scuba diving,37238
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Sandy Bell's,scuba diving,1462
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Scuba Diving Scotland,scuba diving,73012
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Edinburgh Divers BSAC21,scuba diving,4283
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Edinburgh Diving Club,scuba diving,3128
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Aquatron Dive Centre,scuba diving,76064
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Calm + Chaos,scuba diving,4670
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Blue Hippo Diving,scuba diving,61205
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Just Dive HQ,scuba diving,88806
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Dive St Abbs,scuba diving,77507
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Sports Direct,scuba diving,1274
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Capernwray Diving Centre,scuba diving,255845
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,West Coast Diving,scuba diving,122985
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,West Lothian Sub-Aqua Club,scuba diving,33801
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Freedom Diving,scuba diving,60580
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Puffin Dive Centre,scuba diving,202159
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,Port Edgar Chandlery,scuba diving,18099
+"(55.953252, -3.188267)",NQ64 Arcade Bar - Edinburgh,karting,origin,origin,2472
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,The Edinburgh Diving Centre,scuba diving,68591
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Deep Blue Scuba,scuba diving,66435
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Deep Sea World,scuba diving,72201
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Divebunker,scuba diving,86609
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Sandy Bell's,scuba diving,71115
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Scuba Diving Scotland,scuba diving,20278
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Edinburgh Divers BSAC21,scuba diving,75573
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Edinburgh Diving Club,scuba diving,78653
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Aquatron Dive Centre,scuba diving,10994
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Calm + Chaos,scuba diving,73796
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Blue Hippo Diving,scuba diving,9623
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Just Dive HQ,scuba diving,23487
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Dive St Abbs,scuba diving,146893
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Sports Direct,scuba diving,70927
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Capernwray Diving Centre,scuba diving,246286
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,West Coast Diving,scuba diving,57643
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,West Lothian Sub-Aqua Club,scuba diving,42856
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Freedom Diving,scuba diving,43739
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Puffin Dive Centre,scuba diving,167039
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,Port Edgar Chandlery,scuba diving,67470
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Cambuslang (formerly Scotkart),karting,origin,origin,72125
+"(55.953252, -3.188267)",Larkhall Circuit,karting,The Edinburgh Diving Centre,scuba diving,69307
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Deep Blue Scuba,scuba diving,67151
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Deep Sea World,scuba diving,72917
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Divebunker,scuba diving,87325
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Sandy Bell's,scuba diving,71831
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Scuba Diving Scotland,scuba diving,27295
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Edinburgh Divers BSAC21,scuba diving,76290
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Edinburgh Diving Club,scuba diving,79369
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Aquatron Dive Centre,scuba diving,25836
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Calm + Chaos,scuba diving,74513
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Blue Hippo Diving,scuba diving,10841
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Just Dive HQ,scuba diving,38328
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Dive St Abbs,scuba diving,147609
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Sports Direct,scuba diving,71643
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Capernwray Diving Centre,scuba diving,230907
+"(55.953252, -3.188267)",Larkhall Circuit,karting,West Coast Diving,scuba diving,72484
+"(55.953252, -3.188267)",Larkhall Circuit,karting,West Lothian Sub-Aqua Club,scuba diving,43572
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Freedom Diving,scuba diving,50756
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Puffin Dive Centre,scuba diving,181880
+"(55.953252, -3.188267)",Larkhall Circuit,karting,Port Edgar Chandlery,scuba diving,68186
+"(55.953252, -3.188267)",Larkhall Circuit,karting,origin,origin,72841
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,The Edinburgh Diving Centre,scuba diving,94309
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Deep Blue Scuba,scuba diving,99969
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Deep Sea World,scuba diving,77334
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Divebunker,scuba diving,79939
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Sandy Bell's,scuba diving,95044
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Scuba Diving Scotland,scuba diving,124736
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Edinburgh Divers BSAC21,scuba diving,96653
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Edinburgh Diving Club,scuba diving,96746
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Aquatron Dive Centre,scuba diving,128641
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Calm + Chaos,scuba diving,94876
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Blue Hippo Diving,scuba diving,127092
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Just Dive HQ,scuba diving,140530
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Dive St Abbs,scuba diving,180427
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Sports Direct,scuba diving,94156
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Capernwray Diving Centre,scuba diving,359661
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,West Coast Diving,scuba diving,174709
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,West Lothian Sub-Aqua Club,scuba diving,107371
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Freedom Diving,scuba diving,85282
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Puffin Dive Centre,scuba diving,185556
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,Port Edgar Chandlery,scuba diving,80686
+"(55.953252, -3.188267)",TeamSport Go Karting Dundee (formerly ScotKart),karting,origin,origin,95354
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,The Edinburgh Diving Centre,scuba diving,82599
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Deep Blue Scuba,scuba diving,80443
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Deep Sea World,scuba diving,86209
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Divebunker,scuba diving,100617
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Sandy Bell's,scuba diving,85123
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Scuba Diving Scotland,scuba diving,13871
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Edinburgh Divers BSAC21,scuba diving,89582
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Edinburgh Diving Club,scuba diving,92661
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Aquatron Dive Centre,scuba diving,11024
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Calm + Chaos,scuba diving,87805
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Blue Hippo Diving,scuba diving,27827
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Just Dive HQ,scuba diving,7406
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Dive St Abbs,scuba diving,160901
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Sports Direct,scuba diving,84935
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Capernwray Diving Centre,scuba diving,263041
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,West Coast Diving,scuba diving,57839
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,West Lothian Sub-Aqua Club,scuba diving,56864
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Freedom Diving,scuba diving,53318
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Puffin Dive Centre,scuba diving,141761
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,Port Edgar Chandlery,scuba diving,81478
+"(55.953252, -3.188267)",TeamSport Go Karting Glasgow Clydebank (formerly ScotKart),karting,origin,origin,86133
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,The Edinburgh Diving Centre,scuba diving,86970
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Deep Blue Scuba,scuba diving,92631
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Deep Sea World,scuba diving,69996
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Divebunker,scuba diving,53879
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Sandy Bell's,scuba diving,87705
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Scuba Diving Scotland,scuba diving,139244
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Edinburgh Divers BSAC21,scuba diving,89314
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Edinburgh Diving Club,scuba diving,89407
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Aquatron Dive Centre,scuba diving,142295
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Calm + Chaos,scuba diving,87537
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Blue Hippo Diving,scuba diving,127437
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Just Dive HQ,scuba diving,155038
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Dive St Abbs,scuba diving,173089
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Sports Direct,scuba diving,86817
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Capernwray Diving Centre,scuba diving,362576
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,West Coast Diving,scuba diving,189217
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,West Lothian Sub-Aqua Club,scuba diving,100033
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Freedom Diving,scuba diving,113061
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Puffin Dive Centre,scuba diving,218483
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,Port Edgar Chandlery,scuba diving,73347
+"(55.953252, -3.188267)",East of Scotland Kart Club,karting,origin,origin,88015
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,The Edinburgh Diving Centre,scuba diving,12912
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Deep Blue Scuba,scuba diving,13455
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Deep Sea World,scuba diving,16609
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Divebunker,scuba diving,31017
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Sandy Bell's,scuba diving,18135
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Scuba Diving Scotland,scuba diving,60068
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Edinburgh Divers BSAC21,scuba diving,18221
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Edinburgh Diving Club,scuba diving,25673
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Aquatron Dive Centre,scuba diving,63119
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Calm + Chaos,scuba diving,16444
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Blue Hippo Diving,scuba diving,48261
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Just Dive HQ,scuba diving,75862
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Dive St Abbs,scuba diving,93913
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Sports Direct,scuba diving,15724
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Capernwray Diving Centre,scuba diving,283400
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,West Coast Diving,scuba diving,110041
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,West Lothian Sub-Aqua Club,scuba diving,17292
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Freedom Diving,scuba diving,44568
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Puffin Dive Centre,scuba diving,186147
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,Port Edgar Chandlery,scuba diving,7620
+"(55.953252, -3.188267)",Xtreme Combat Laser Tag,karting,origin,origin,16922
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,The Edinburgh Diving Centre,scuba diving,42328
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Deep Blue Scuba,scuba diving,47989
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Deep Sea World,scuba diving,25354
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Divebunker,scuba diving,27959
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Sandy Bell's,scuba diving,43063
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Scuba Diving Scotland,scuba diving,67320
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Edinburgh Divers BSAC21,scuba diving,44672
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Edinburgh Diving Club,scuba diving,44765
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Aquatron Dive Centre,scuba diving,71225
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Calm + Chaos,scuba diving,42895
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Blue Hippo Diving,scuba diving,69676
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Just Dive HQ,scuba diving,83114
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Dive St Abbs,scuba diving,128447
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Sports Direct,scuba diving,42175
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Capernwray Diving Centre,scuba diving,302245
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,West Coast Diving,scuba diving,117293
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,West Lothian Sub-Aqua Club,scuba diving,55391
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Freedom Diving,scuba diving,32916
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Puffin Dive Centre,scuba diving,165868
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,Port Edgar Chandlery,scuba diving,28705
+"(55.953252, -3.188267)",Knockhill Karting Circuit,karting,origin,origin,43373
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,The Edinburgh Diving Centre,scuba diving,69345
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Deep Blue Scuba,scuba diving,67189
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Deep Sea World,scuba diving,72955
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Divebunker,scuba diving,87363
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Sandy Bell's,scuba diving,71869
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Scuba Diving Scotland,scuba diving,27333
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Edinburgh Divers BSAC21,scuba diving,76328
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Edinburgh Diving Club,scuba diving,79407
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Aquatron Dive Centre,scuba diving,25874
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Calm + Chaos,scuba diving,74551
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Blue Hippo Diving,scuba diving,10879
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Just Dive HQ,scuba diving,38366
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Dive St Abbs,scuba diving,147647
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Sports Direct,scuba diving,71681
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Capernwray Diving Centre,scuba diving,230945
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,West Coast Diving,scuba diving,72522
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,West Lothian Sub-Aqua Club,scuba diving,43610
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Freedom Diving,scuba diving,50794
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Puffin Dive Centre,scuba diving,181918
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,Port Edgar Chandlery,scuba diving,68224
+"(55.953252, -3.188267)","West of Scotland Kart Club, Larkhall Circuit",karting,origin,origin,72879
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,The Edinburgh Diving Centre,scuba diving,36363
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Deep Blue Scuba,scuba diving,42024
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Deep Sea World,scuba diving,19389
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Divebunker,scuba diving,14736
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Sandy Bell's,scuba diving,37098
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Scuba Diving Scotland,scuba diving,88637
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Edinburgh Divers BSAC21,scuba diving,38707
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Edinburgh Diving Club,scuba diving,38800
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Aquatron Dive Centre,scuba diving,91688
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Calm + Chaos,scuba diving,36930
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Blue Hippo Diving,scuba diving,76830
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Just Dive HQ,scuba diving,104431
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Dive St Abbs,scuba diving,122482
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Sports Direct,scuba diving,36210
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Capernwray Diving Centre,scuba diving,311969
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,West Coast Diving,scuba diving,138610
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,West Lothian Sub-Aqua Club,scuba diving,49426
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Freedom Diving,scuba diving,62454
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Puffin Dive Centre,scuba diving,204033
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,Port Edgar Chandlery,scuba diving,22740
+"(55.953252, -3.188267)",HRP Lochgelly Raceway,karting,origin,origin,37408
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,The Edinburgh Diving Centre,scuba diving,32820
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Deep Blue Scuba,scuba diving,38481
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Deep Sea World,scuba diving,15846
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Divebunker,scuba diving,11124
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Sandy Bell's,scuba diving,33555
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Scuba Diving Scotland,scuba diving,85094
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Edinburgh Divers BSAC21,scuba diving,35164
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Edinburgh Diving Club,scuba diving,35257
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Aquatron Dive Centre,scuba diving,88145
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Calm + Chaos,scuba diving,33387
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Blue Hippo Diving,scuba diving,73287
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Just Dive HQ,scuba diving,100888
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Dive St Abbs,scuba diving,118939
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Sports Direct,scuba diving,32667
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Capernwray Diving Centre,scuba diving,308426
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,West Coast Diving,scuba diving,135067
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,West Lothian Sub-Aqua Club,scuba diving,45883
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Freedom Diving,scuba diving,58911
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Puffin Dive Centre,scuba diving,193292
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,Port Edgar Chandlery,scuba diving,19197
+"(55.953252, -3.188267)",Cowdenbeath Racewall,karting,origin,origin,33865
+"(55.953252, -3.188267)",Cluny Activities,karting,The Edinburgh Diving Centre,scuba diving,42957
+"(55.953252, -3.188267)",Cluny Activities,karting,Deep Blue Scuba,scuba diving,48618
+"(55.953252, -3.188267)",Cluny Activities,karting,Deep Sea World,scuba diving,25983
+"(55.953252, -3.188267)",Cluny Activities,karting,Divebunker,scuba diving,21330
+"(55.953252, -3.188267)",Cluny Activities,karting,Sandy Bell's,scuba diving,43692
+"(55.953252, -3.188267)",Cluny Activities,karting,Scuba Diving Scotland,scuba diving,95231
+"(55.953252, -3.188267)",Cluny Activities,karting,Edinburgh Divers BSAC21,scuba diving,45301
+"(55.953252, -3.188267)",Cluny Activities,karting,Edinburgh Diving Club,scuba diving,45394
+"(55.953252, -3.188267)",Cluny Activities,karting,Aquatron Dive Centre,scuba diving,98282
+"(55.953252, -3.188267)",Cluny Activities,karting,Calm + Chaos,scuba diving,43524
+"(55.953252, -3.188267)",Cluny Activities,karting,Blue Hippo Diving,scuba diving,83424
+"(55.953252, -3.188267)",Cluny Activities,karting,Just Dive HQ,scuba diving,111025
+"(55.953252, -3.188267)",Cluny Activities,karting,Dive St Abbs,scuba diving,129076
+"(55.953252, -3.188267)",Cluny Activities,karting,Sports Direct,scuba diving,42804
+"(55.953252, -3.188267)",Cluny Activities,karting,Capernwray Diving Centre,scuba diving,318563
+"(55.953252, -3.188267)",Cluny Activities,karting,West Coast Diving,scuba diving,145204
+"(55.953252, -3.188267)",Cluny Activities,karting,West Lothian Sub-Aqua Club,scuba diving,56020
+"(55.953252, -3.188267)",Cluny Activities,karting,Freedom Diving,scuba diving,69048
+"(55.953252, -3.188267)",Cluny Activities,karting,Puffin Dive Centre,scuba diving,210627
+"(55.953252, -3.188267)",Cluny Activities,karting,Port Edgar Chandlery,scuba diving,29334
+"(55.953252, -3.188267)",Cluny Activities,karting,origin,origin,44002
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,The Edinburgh Diving Centre,scuba diving,13727
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Deep Blue Scuba,scuba diving,13771
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Deep Sea World,scuba diving,10725
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Divebunker,scuba diving,25133
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Sandy Bell's,scuba diving,14462
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Scuba Diving Scotland,scuba diving,65061
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Edinburgh Divers BSAC21,scuba diving,16071
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Edinburgh Diving Club,scuba diving,16164
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Aquatron Dive Centre,scuba diving,68112
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Calm + Chaos,scuba diving,14294
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Blue Hippo Diving,scuba diving,53254
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Just Dive HQ,scuba diving,80855
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Dive St Abbs,scuba diving,97285
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Sports Direct,scuba diving,13574
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Capernwray Diving Centre,scuba diving,288393
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,West Coast Diving,scuba diving,115034
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,West Lothian Sub-Aqua Club,scuba diving,21291
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Freedom Diving,scuba diving,45247
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Puffin Dive Centre,scuba diving,186826
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,Port Edgar Chandlery,scuba diving,3427
+"(55.953252, -3.188267)",Off-Road Buggies Battlezone Edinburgh,karting,origin,origin,14772
+"(55.953252, -3.188267)",East Links Family Park,karting,The Edinburgh Diving Centre,scuba diving,54011
+"(55.953252, -3.188267)",East Links Family Park,karting,Deep Blue Scuba,scuba diving,55685
+"(55.953252, -3.188267)",East Links Family Park,karting,Deep Sea World,scuba diving,78260
+"(55.953252, -3.188267)",East Links Family Park,karting,Divebunker,scuba diving,92668
+"(55.953252, -3.188267)",East Links Family Park,karting,Sandy Bell's,scuba diving,47686
+"(55.953252, -3.188267)",East Links Family Park,karting,Scuba Diving Scotland,scuba diving,118651
+"(55.953252, -3.188267)",East Links Family Park,karting,Edinburgh Divers BSAC21,scuba diving,45062
+"(55.953252, -3.188267)",East Links Family Park,karting,Edinburgh Diving Club,scuba diving,46347
+"(55.953252, -3.188267)",East Links Family Park,karting,Aquatron Dive Centre,scuba diving,121702
+"(55.953252, -3.188267)",East Links Family Park,karting,Calm + Chaos,scuba diving,47241
+"(55.953252, -3.188267)",East Links Family Park,karting,Blue Hippo Diving,scuba diving,106844
+"(55.953252, -3.188267)",East Links Family Park,karting,Just Dive HQ,scuba diving,134445
+"(55.953252, -3.188267)",East Links Family Park,karting,Dive St Abbs,scuba diving,35499
+"(55.953252, -3.188267)",East Links Family Park,karting,Sports Direct,scuba diving,47129
+"(55.953252, -3.188267)",East Links Family Park,karting,Capernwray Diving Centre,scuba diving,295371
+"(55.953252, -3.188267)",East Links Family Park,karting,West Coast Diving,scuba diving,168624
+"(55.953252, -3.188267)",East Links Family Park,karting,West Lothian Sub-Aqua Club,scuba diving,79440
+"(55.953252, -3.188267)",East Links Family Park,karting,Freedom Diving,scuba diving,106219
+"(55.953252, -3.188267)",East Links Family Park,karting,Puffin Dive Centre,scuba diving,247798
+"(55.953252, -3.188267)",East Links Family Park,karting,Port Edgar Chandlery,scuba diving,73529
+"(55.953252, -3.188267)",East Links Family Park,karting,origin,origin,45748
+"(55.953252, -3.188267)",Marcos,karting,The Edinburgh Diving Centre,scuba diving,1426
+"(55.953252, -3.188267)",Marcos,karting,Deep Blue Scuba,scuba diving,3332
+"(55.953252, -3.188267)",Marcos,karting,Deep Sea World,scuba diving,22151
+"(55.953252, -3.188267)",Marcos,karting,Divebunker,scuba diving,36560
+"(55.953252, -3.188267)",Marcos,karting,Sandy Bell's,scuba diving,2620
+"(55.953252, -3.188267)",Marcos,karting,Scuba Diving Scotland,scuba diving,72883
+"(55.953252, -3.188267)",Marcos,karting,Edinburgh Divers BSAC21,scuba diving,5277
+"(55.953252, -3.188267)",Marcos,karting,Edinburgh Diving Club,scuba diving,4226
+"(55.953252, -3.188267)",Marcos,karting,Aquatron Dive Centre,scuba diving,75935
+"(55.953252, -3.188267)",Marcos,karting,Calm + Chaos,scuba diving,5594
+"(55.953252, -3.188267)",Marcos,karting,Blue Hippo Diving,scuba diving,61076
+"(55.953252, -3.188267)",Marcos,karting,Just Dive HQ,scuba diving,88677
+"(55.953252, -3.188267)",Marcos,karting,Dive St Abbs,scuba diving,87038
+"(55.953252, -3.188267)",Marcos,karting,Sports Direct,scuba diving,2268
+"(55.953252, -3.188267)",Marcos,karting,Capernwray Diving Centre,scuba diving,257233
+"(55.953252, -3.188267)",Marcos,karting,West Coast Diving,scuba diving,122856
+"(55.953252, -3.188267)",Marcos,karting,West Lothian Sub-Aqua Club,scuba diving,33672
+"(55.953252, -3.188267)",Marcos,karting,Freedom Diving,scuba diving,60451
+"(55.953252, -3.188267)",Marcos,karting,Puffin Dive Centre,scuba diving,202030
+"(55.953252, -3.188267)",Marcos,karting,Port Edgar Chandlery,scuba diving,17421
+"(55.953252, -3.188267)",Marcos,karting,origin,origin,3466
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,The Edinburgh Diving Centre,scuba diving,6379
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Deep Blue Scuba,scuba diving,8285
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Deep Sea World,scuba diving,25341
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Divebunker,scuba diving,39750
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Sandy Bell's,scuba diving,4192
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Scuba Diving Scotland,scuba diving,77272
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Edinburgh Divers BSAC21,scuba diving,386
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Edinburgh Diving Club,scuba diving,4688
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Aquatron Dive Centre,scuba diving,80323
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Calm + Chaos,scuba diving,3534
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Blue Hippo Diving,scuba diving,65465
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Just Dive HQ,scuba diving,93066
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Dive St Abbs,scuba diving,76546
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Sports Direct,scuba diving,4346
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Capernwray Diving Centre,scuba diving,270401
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,West Coast Diving,scuba diving,127245
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,West Lothian Sub-Aqua Club,scuba diving,38061
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Freedom Diving,scuba diving,59922
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Puffin Dive Centre,scuba diving,201501
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,Port Edgar Chandlery,scuba diving,20611
+"(55.953252, -3.188267)",Wonder World Soft Play and Kids & Group Party Venue Edinburgh (Leith),karting,origin,origin,2838
+"(55.953252, -3.188267)",origin,origin,The Edinburgh Diving Centre,scuba diving,3178
+"(55.953252, -3.188267)",origin,origin,Deep Blue Scuba,scuba diving,5712
+"(55.953252, -3.188267)",origin,origin,Deep Sea World,scuba diving,24630
+"(55.953252, -3.188267)",origin,origin,Divebunker,scuba diving,39039
+"(55.953252, -3.188267)",origin,origin,Sandy Bell's,scuba diving,1346
+"(55.953252, -3.188267)",origin,origin,Scuba Diving Scotland,scuba diving,75263
+"(55.953252, -3.188267)",origin,origin,Edinburgh Divers BSAC21,scuba diving,2756
+"(55.953252, -3.188267)",origin,origin,Edinburgh Diving Club,scuba diving,2509
+"(55.953252, -3.188267)",origin,origin,Aquatron Dive Centre,scuba diving,78315
+"(55.953252, -3.188267)",origin,origin,Calm + Chaos,scuba diving,3585
+"(55.953252, -3.188267)",origin,origin,Blue Hippo Diving,scuba diving,63456
+"(55.953252, -3.188267)",origin,origin,Just Dive HQ,scuba diving,91057
+"(55.953252, -3.188267)",origin,origin,Dive St Abbs,scuba diving,76995
+"(55.953252, -3.188267)",origin,origin,Sports Direct,scuba diving,1910
+"(55.953252, -3.188267)",origin,origin,Capernwray Diving Centre,scuba diving,257374
+"(55.953252, -3.188267)",origin,origin,West Coast Diving,scuba diving,125236
+"(55.953252, -3.188267)",origin,origin,West Lothian Sub-Aqua Club,scuba diving,36052
+"(55.953252, -3.188267)",origin,origin,Freedom Diving,scuba diving,59211
+"(55.953252, -3.188267)",origin,origin,Puffin Dive Centre,scuba diving,200790
+"(55.953252, -3.188267)",origin,origin,Port Edgar Chandlery,scuba diving,19900
+"(55.953252, -3.188267)",origin,origin,origin,origin,0
