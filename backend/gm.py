@@ -10,7 +10,7 @@ from itertools import product, permutations
 import math
 
 log_df = pd.DataFrame(columns=["u_dest", "u_in",])
-api_key = "AIzaSyAn7mQS3tRfditAyRrsrKtya2wgAlSLfrs"
+api_key = "API KEY"
 home = (53.22805741305425, -4.130036161565304)
 
 gmaps = googlemaps.Client(key=api_key)
